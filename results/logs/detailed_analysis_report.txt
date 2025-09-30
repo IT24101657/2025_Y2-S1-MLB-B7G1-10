@@ -1,0 +1,34 @@
+LABEL DISTRIBUTION ANALYSIS REPORT
+==================================================
+Generated on: 2025-09-28 22:28:30
+Dataset path: C:\Users\User\RealTimeObjectDetection\Tensorflow\workspace\images\train\train
+
+SUMMARY STATISTICS:
+------------------------------
+Original labels:   3,744
+Augmented labels:  5,615
+Total labels:      9,359
+Augmentation gain: 1.5x
+Original files:    3746
+Augmented files:   5615
+Total files:       9361
+
+LABEL-BY-LABEL BREAKDOWN:
+----------------------------------------------------------------------
+Label    Original   Augmented   Total    Aug Ratio  % of Total
+----------------------------------------------------------------------
+A        502        753         1,255    1.5       x 13.4    %
+B        546        819         1,365    1.5       x 14.6    %
+L        496        744         1,240    1.5       x 13.2    %
+O        462        693         1,155    1.5       x 12.3    %
+V        476        714         1,190    1.5       x 12.7    %
+D        502        753         1,255    1.5       x 13.4    %
+----------------------------------------------------------------------
+TOTAL    3,744      5,615       9,359   
+
+DATA BALANCE ANALYSIS:
+------------------------------
+Most common label: 14.6% of dataset
+Least common label: 12.3% of dataset
+Balance ratio: 1.2:1
+STATUS: Dataset is well balanced! [GOOD]

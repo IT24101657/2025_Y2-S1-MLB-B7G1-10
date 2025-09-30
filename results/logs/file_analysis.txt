@@ -1,0 +1,33 @@
+FILE ANALYSIS REPORT
+==============================
+Original files: 3746
+Augmented files: 5615
+Total files: 9361
+
+SAMPLE ORIGINAL FILES:
+-------------------------
+A1_1 (2).xml
+A1_1 (2)_orig.xml
+A1_1.xml
+A1_10.xml
+A1_10_orig.xml
+A1_11.xml
+A1_11_orig.xml
+A1_12.xml
+A1_12_orig.xml
+A1_13.xml
+... and 3736 more
+
+SAMPLE AUGMENTED FILES:
+-------------------------
+A1_1 (2)_aug_0.xml
+A1_1 (2)_aug_1.xml
+A1_1 (2)_aug_2.xml
+A1_10_aug_0.xml
+A1_10_aug_1.xml
+A1_10_aug_2.xml
+A1_11_aug_0.xml
+A1_11_aug_1.xml
+A1_11_aug_2.xml
+A1_12_aug_0.xml
+... and 5605 more
